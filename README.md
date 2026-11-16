@@ -70,6 +70,7 @@ Hands-on technology professional focused on software, infrastructure, networking
       <ul>
         <li><strong><a href="https://github.com/andrewtryder/docknet">docknet</a></strong> — Native macOS menu-bar Ethernet/Wi-Fi failover observer</li>
         <li><strong><a href="https://github.com/andrewtryder/sunsethue-macos">sunsethue-macos</a></strong> — Native macOS app for sunrise/sunset quality forecasts across saved locations</li>
+        <li><strong><a href="https://github.com/andrewtryder/bondscanner-macos">bondscanner-macos</a></strong> — Lightweight macOS savings bond scanner using native Apple Vision OCR and AVFoundation</li>
       </ul>
       <h4>🖥️ Self-hosted tools</h4>
       <ul>
@@ -94,7 +95,6 @@ I build and maintain public custom integrations (HACS) that bring household devi
 - **[ha-smart-oil-gauge](https://github.com/andrewtryder/ha-smart-oil-gauge)** — Smart Oil Gauge (tank level, burn rate, runout projections)
 - **[ha-voipms](https://github.com/andrewtryder/ha-voipms)** — VoIP.ms (balance, SIP registration, SMS)
 - **[ha-eversource](https://github.com/andrewtryder/ha-eversource)** — Eversource electricity tariff rates
-- **[ha-myq-garage](https://github.com/andrewtryder/ha-myq-garage)** — MyQ garage door status (pairs with Cloudflare Worker)
 - **[ha-ecowater-cloud](https://github.com/andrewtryder/ha-ecowater-cloud)** — EcoWater Cloud water treatment systems
 - **[ha-herohealth](https://github.com/andrewtryder/ha-herohealth)** — Hero Health pill machine
 - **[ha-ebay](https://github.com/andrewtryder/ha-ebay)** — eBay activity monitor
